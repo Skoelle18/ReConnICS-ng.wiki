@@ -42,7 +42,7 @@ no remote content. `serve` needs an index and refuses one whose signature does n
 | `serve` | `--pubkey FILE` | Public key that verifies the index | required unless `--insecure-no-verify` |
 | `serve` | `--data DIR` | Where the console stores uploaded captures, observations, edits and the change log | `data/site` |
 
-- `--index` points at the signed advisory **data file** (`data/index.json`), not a git branch. Git and the `advisory-index` release version and ship that file; the console only reads it and refuses one whose signature does not verify.
+- `--index` points at the signed advisory **data file** (`data/index.json`). When running the install script, this is retrieved from our release version
 - `--data` (default `data/site`) is the console's working directory: uploaded PCAPs, analyzer output, analyst edits and the append-only change log persist there across restarts. Use a fresh directory for a clean demo.
 ```text
 DIR/captures/c0001.pcap        uploaded capture
